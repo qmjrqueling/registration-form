@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">Register</div>
+
+    <form id="regForm">
+
+        <div class="row">
+            <input type="text" placeholder="First Name" id="fname" required>
+            <input type="text" placeholder="Last Name" id="lname" required>
+        </div>
+
+        <div class="row">
+            <input type="text" placeholder="Username" required>
+            <input type="text" placeholder="Phone Number" required>
+        </div>
+
+        <div class="row">
+            <input type="email" placeholder="Your E-Mail Address" id="email" required>
+        </div>
+
+        <div class="row">
+            <select required>
+                <option value="">Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <input type="date" required>
+        </div>
+
+        <div class="row">
+            <select required>
+                <option value="">Country</option>
+                <option>Philippines</option>
+                <option>Other</option>
+            </select>
+
+            <input type="text" placeholder="Company Name" required>
+        </div>
+
+        <div class="row">
+            <textarea placeholder="Home Address" required></textarea>
+            <textarea placeholder="Office Address" required></textarea>
+        </div>
+
+        <div class="row">
+            <input type="password" placeholder="Password" id="password" required>
+            <input type="password" placeholder="Confirm Password" id="confirm" required>
+        </div>
+
+        <div class="row">
+            <label><input type="checkbox" required> I agree with the terms</label>
+        </div>
+
+        <button class="btn" type="submit">Register</button>
+
+        <p class="error" id="errorMsg"></p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
